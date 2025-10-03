@@ -1,0 +1,4 @@
+﻿  Cells.cpp
+C:\Users\KORCH\projects\Спортивное программирование\контест_4\Cells\Cells\Cells.cpp(39,19): warning C4244: =: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\KORCH\projects\Спортивное программирование\контест_4\Cells\Cells\Cells.cpp(40,19): warning C4244: =: преобразование "__int64" в "int", возможна потеря данных
+  Cells.vcxproj -> C:\Users\KORCH\projects\Спортивное программирование\контест_4\Cells\x64\Debug\Cells.exe

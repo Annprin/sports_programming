@@ -1,0 +1,3 @@
+﻿  searchNearest.cpp
+C:\Users\KORCH\projects\Спортивное программирование\контест_3\searchNearest\searchNearest\searchNearest.cpp(21,15): warning C4244: инициализация: преобразование "__int64" в "int", возможна потеря данных
+  searchNearest.vcxproj -> C:\Users\KORCH\projects\Спортивное программирование\контест_3\searchNearest\x64\Debug\searchNearest.exe

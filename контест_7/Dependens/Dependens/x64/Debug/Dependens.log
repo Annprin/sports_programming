@@ -1,0 +1,3 @@
+﻿  Dependens.cpp
+C:\Users\KORCH\projects\Спортивное программирование\контест_7\Dependens\Dependens\Dependens.cpp(55,15): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Dependens.vcxproj -> C:\Users\KORCH\projects\Спортивное программирование\контест_7\Dependens\x64\Debug\Dependens.exe

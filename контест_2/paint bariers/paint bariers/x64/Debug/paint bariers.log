@@ -1,0 +1,3 @@
+﻿  paint bariers.cpp
+C:\Users\KORCH\projects\Спортивное программирование\контест_2\paint bariers\paint bariers\paint bariers.cpp(34,25): warning C4267: =: преобразование из "size_t" в "int"; возможна потеря данных
+  paint bariers.vcxproj -> C:\Users\KORCH\projects\Спортивное программирование\контест_2\paint bariers\x64\Debug\paint bariers.exe

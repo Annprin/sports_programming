@@ -1,0 +1,12 @@
+﻿  NOD and query.cpp
+C:\Users\KORCH\projects\Спортивное программирование\контест_4\NOD and query\NOD and query\NOD and query.cpp(34,23): warning C4244: аргумент: преобразование "_Ty" в "int", возможна потеря данных
+C:\Users\KORCH\projects\Спортивное программирование\контест_4\NOD and query\NOD and query\NOD and query.cpp(34,23): warning C4244:         with
+C:\Users\KORCH\projects\Спортивное программирование\контест_4\NOD and query\NOD and query\NOD and query.cpp(34,23): warning C4244:         [
+C:\Users\KORCH\projects\Спортивное программирование\контест_4\NOD and query\NOD and query\NOD and query.cpp(34,23): warning C4244:             _Ty=__int64
+C:\Users\KORCH\projects\Спортивное программирование\контест_4\NOD and query\NOD and query\NOD and query.cpp(34,23): warning C4244:         ]
+C:\Users\KORCH\projects\Спортивное программирование\контест_4\NOD and query\NOD and query\NOD and query.cpp(34,17): warning C4244: аргумент: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\KORCH\projects\Спортивное программирование\контест_4\NOD and query\NOD and query\NOD and query.cpp(39,26): warning C4244: аргумент: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\KORCH\projects\Спортивное программирование\контест_4\NOD and query\NOD and query\NOD and query.cpp(39,20): warning C4244: аргумент: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\KORCH\projects\Спортивное программирование\контест_4\NOD and query\NOD and query\NOD and query.cpp(45,36): warning C4244: аргумент: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\KORCH\projects\Спортивное программирование\контест_4\NOD and query\NOD and query\NOD and query.cpp(45,26): warning C4244: аргумент: преобразование "__int64" в "int", возможна потеря данных
+  NOD and query.vcxproj -> C:\Users\KORCH\projects\Спортивное программирование\контест_4\NOD and query\x64\Debug\NOD and query.exe

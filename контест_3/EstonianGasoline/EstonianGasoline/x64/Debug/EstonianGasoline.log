@@ -1,0 +1,4 @@
+﻿  EstonianGasoline.cpp
+C:\Users\KORCH\projects\Спортивное программирование\контест_3\EstonianGasoline\EstonianGasoline\EstonianGasoline.cpp(22,15): warning C4244: инициализация: преобразование "__int64" в "int", возможна потеря данных
+C:\Users\KORCH\projects\Спортивное программирование\контест_3\EstonianGasoline\EstonianGasoline\EstonianGasoline.cpp(23,15): warning C4244: инициализация: преобразование "__int64" в "int", возможна потеря данных
+  EstonianGasoline.vcxproj -> C:\Users\KORCH\projects\Спортивное программирование\контест_3\EstonianGasoline\x64\Debug\EstonianGasoline.exe

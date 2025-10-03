@@ -1,0 +1,7 @@
+﻿  Back to the Future.cpp
+C:\Users\KORCH\projects\Спортивное программирование\контест_8\Back to the Future\Back to the Future\Back to the Future.cpp(37,23): warning C4244: инициализация: преобразование "_Ty" в "int", возможна потеря данных
+C:\Users\KORCH\projects\Спортивное программирование\контест_8\Back to the Future\Back to the Future\Back to the Future.cpp(37,23): warning C4244:         with
+C:\Users\KORCH\projects\Спортивное программирование\контест_8\Back to the Future\Back to the Future\Back to the Future.cpp(37,23): warning C4244:         [
+C:\Users\KORCH\projects\Спортивное программирование\контест_8\Back to the Future\Back to the Future\Back to the Future.cpp(37,23): warning C4244:             _Ty=__int64
+C:\Users\KORCH\projects\Спортивное программирование\контест_8\Back to the Future\Back to the Future\Back to the Future.cpp(37,23): warning C4244:         ]
+  Back to the Future.vcxproj -> C:\Users\KORCH\projects\Спортивное программирование\контест_8\Back to the Future\x64\Debug\Back to the Future.exe

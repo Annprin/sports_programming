@@ -1,0 +1,3 @@
+﻿  Mirror pairs.cpp
+C:\Users\KORCH\projects\Спортивное программирование\контест_5\Mirror pairs\Mirror pairs\Mirror pairs.cpp(26,21): warning C4267: инициализация: преобразование из "size_t" в "int"; возможна потеря данных
+  Mirror pairs.vcxproj -> C:\Users\KORCH\projects\Спортивное программирование\контест_5\Mirror pairs\x64\Debug\Mirror pairs.exe
